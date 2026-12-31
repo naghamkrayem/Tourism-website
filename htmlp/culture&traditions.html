@@ -1,0 +1,121 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>   
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/culture&tradition.css">
+    <title>culture&traditions</title>
+</head>
+<body>     
+     <header>     
+        <nav class="navbar">   
+          <div id="logo">
+             <a href="../index.html"> <img src="../images/logo.png" alt="logo" height="80px"> </a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()"> ☰ </div>  
+            <ul class="menu" id="main-menu"> 
+                <li> <a href="../index.html">Home </a>  </li>
+                <li> <a href="../index.html#about-us">About Us </a> </li>
+                <li class="has-submenu"> <a href="../htmlp/destination.html" onlick="toggleSubMenu(event)"> Destinations </a>  
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/mount.html">Mount Lebanon </a> </li>
+                        <li> <a href="../htmlp/beirut.html">Beirut </a> </li>
+                        <li> <a href="../htmlp/south.html">South </a> </li>
+                        <li> <a href="../htmlp/north.html">North </a> </li>
+                        <li> <a href="../htmlp/beqaa.html">Bekaa </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu"> <a href="../htmlp/experience.html" onclick="toggleSubMenu(event)">Experiences</a> 
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/food&cuisine.html">Food & Cuisine </a> </li>
+                        <li> <a href="../htmlp/culture&traditions.html">Culture & Traditions </a></li>
+                        <li> <a href="../htmlp/outdooradventure.html">Outdoor Adventures </a> </li>
+                        <li> <a href="../htmlp/souvenir.html">Shopping & Souvenirs </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu">
+                    <a href="../htmlp/plan.html" onclick="toggleSubMenu(event)">Plan Your Trip</a>
+                    <ul class="sub">
+                      <li><a href="../htmlp/travel.html">Travel Tips & Safety</a></li>
+                      <li><a href="../htmlp/transportation.html">Transportation & Accommodation Guide</a></li>
+                      <li><a href="../htmlp/itinery.html">Itinerary Ideas</a></li>
+                    </ul>
+                </li>
+                <li> <a href="../htmlp/contact.html"> Contact Us </a> </li>
+            </ul>
+        </nav>
+      </header>
+
+   
+    <section class="intro">
+      <div class="overlay">
+       <img src="../images/trad/trad4.jpg" alt="Lebanese Tradition">
+        <div class="intro-text">
+          <h1>Culture & Traditions</h1>
+          <p>Where history dances with the present every song, every handcraft, every celebration tells Lebanon’s story.</p>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section class="traditions">
+      <div class="trad-item">
+        <img src="../images/trad/traddress.jpg" alt="Lebanese Heritage">
+         <div class="text">
+          <h3>Echoes of Heritage</h3>
+          <p>Lebanon’s heart beats with stories passed from generation to generation of artisans in Tripoli, poets in Zahle, and musicians in Beirut’s golden age. The blend of East and West shaped a culture that’s both ancient and modern.</p>
+        </div>
+      </div>
+
+      <div class="trad-item">
+          <img src="../images/trad/dabke1.jpg" alt="Dabke Dance">
+          <div class="text">
+            <h3>Dabke: The Dance of Unity</h3>
+            <p>Hands joined, feet stamping Dabke is a celebration of strength, joy, and togetherness.</p>
+          </div>
+      </div>
+
+      <div class="trad-item ">
+        <img src="../images/trad/craft1.jpg" alt="Handcrafts">
+        <div class="text">
+          <h3>Handcrafts & Artisans</h3>
+          <p>From glassblowers in Sarafand to wood carvers in Jezzine, Lebanon’s crafts carry the soul of our ancestors.</p>
+        </div>
+      </div>     
+
+      <div class="trad-item">
+        <img src="../images/trad/festival2.jpg" alt="Festival">
+        <div class="text">
+          <h3>Festivals of Color</h3>
+          <p>Music, laughter, and fireworks from Baalbek to Byblos, each summer becomes a stage for our traditions.</p>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="quote">
+      <p>“In Lebanon, tradition isn’t about the past it’s the rhythm of every heartbeat.”</p>
+    </section>
+
+    <section class="location">
+      <h2>Step into the Story</h2>
+      <a href="destination.html" class="btn">Discover destinations</a>
+    </section>
+
+    <footer id="contact-us">
+      <p>Email: info@explorelebanon.com</p>
+      <p>Phone:+961 70 000 000</p>
+      <p>© 2025 Lebanon Tourism. All rights reserved.</p>
+    </footer>
+     
+        
+    <script>
+      function toggleMenu() {
+      document.getElementById('main-menu').classList.toggle('show');
+     }
+    </script>
+  </body>
+</html>

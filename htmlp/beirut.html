@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/project.css">
+    <link rel="stylesheet" href="../css/beirut.css">
+    <title>Beirut</title>
+</head>  
+<body></body>      
+      <header> 
+        <nav class="navbar">
+          <div id="logo">     
+           <a href="../index.html"> <img src="../images/logo.png" alt="logo" height="80px"> </a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()"> ☰ </div>
+            <ul class="menu" id="main-menu"> 
+                <li> <a href="../index.html">Home </a>  </li>
+                <li> <a href="../index.html#about-us">About Us </a> </li>
+                <li class="has-submenu"> <a href="../htmlp/destination.html" onlick="toggleSubMenu(event)"> Destinations </a>  
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/mount.html">Mount Lebanon </a> </li>
+                        <li> <a href="../htmlp/beirut.html">Beirut </a> </li>
+                        <li> <a href="../htmlp/south.html">South </a> </li>
+                        <li> <a href="../htmlp/north.html">North </a> </li>
+                        <li> <a href="../htmlp/beqaa.html">Bekaa </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu"> <a href="../htmlp/experience.html" onclick="toggleSubMenu(event)">Experiences</a> 
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/food&cuisine.html">Food & Cuisine </a> </li>
+                        <li> <a href="../htmlp/culture&traditions.html">Culture & Traditions </a></li>
+                        <li> <a href="../htmlp/outdooradventure.html">Outdoor Adventures </a> </li>
+                        <li> <a href="../htmlp/souvenir.html">Shopping & Souvenirs </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu">
+                    <a href="../htmlp/plan.html" onclick="toggleSubMenu(event)">Plan Your Trip</a>
+                    <ul class="sub">
+                      <li><a href="../htmlp/travel.html">Travel Tips & Safety</a></li>
+                      <li><a href="../htmlp/transportation.html">Transportation & Accommodation Guide</a></li>
+                      <li><a href="../htmlp/itinery.html">Itinerary Ideas</a></li>
+                    </ul>
+                </li>
+                 <li> <a href="../htmlp/contact.html"> Contact Us </a> </li>
+            </ul>
+            
+        </nav>
+      </header>
+
+      <h1 class="title"> Destinations: Beirut</h1>
+
+    <section class="place-section">
+      <h2 id="raouche" >Raouche (Pigeon Rocks)</h2>
+
+      <div class="multi-slider">
+        <button class="arrow left" onclick="slideGallery(this, -1)">❮</button>
+
+        <div class="multi-slider-track">
+          <img src="/images/beirut/raouche4.jpg" alt="raouche">
+          <img src="/images/beirut/raouche5.jpg" alt="raouche">
+          <img src="/images/beirut/raouche6.jpg" alt="raouche">
+          <img src="/images/beirut/raouche2.jpg" alt="raouche">
+          <img src="/images/beirut/raouche3.jpg" alt="raouche">
+        </div>
+
+        <button class="arrow right" onclick="slideGallery(this, 1)">❯</button>
+      </div>
+
+      <p class="place-description">
+        Located in the western part of Beirut, the iconic Raouche Rocks (Pigeon Rocks) are natural limestone 
+        formations standing proudly in the Mediterranean Sea. They are one of Lebanon’s most famous landmarks, 
+        offering breathtaking sunset views and a relaxing atmosphere along the Corniche.
+      </p>
+
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6624.242806762606!2d35.47363370000001!3d33.886527049999984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f10cc3b37de27%3A0x1c08c508afed92b8!2sRaoucheh%2C%20Beirut!5e0!3m2!1sen!2slb!4v1761716209453!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          width="600"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <a href="experiences.html" class="experience-link">Link to Experiences →</a>
+    </section>
+
+
+    <section class="place-section">
+      <h2>The National Museum</h2>
+
+      <div class="multi-slider">
+        <button class="arrow left" onclick="slideGallery(this, -1)">❮</button>
+        <div class="multi-slider-track"> 
+          <img src="/images/beirut/museum2.jpg" alt="Raouche">
+          <img src="/images/beirut/museum3.jpg" alt="Raouche">
+          <img src="/images/beirut/museum4.jpg" alt="Raouche">
+          <img src="/images/beirut/museum5.jpg" alt="Raouche">
+          <img src="/images/beirut/museum6.jpg" alt="Raouche">
+        </div>
+
+        <button class="arrow right" onclick="slideGallery(this, 1)">❯</button>
+      </div>
+
+      <p class="place-description">
+        The National Museum of Beirut is the principal museum of archaeology in Lebanon. The collection begun after World War I, and the museum was officially opened in 1942.
+      </p>
+
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3312.4378956706855!2d35.51245157555272!3d33.87837447322294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f1705bf01caff%3A0x241292ecea61d223!2sNational%20Museum%20of%20Beirut!5e0!3m2!1sen!2slb!4v1761717022206!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          width="600"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </div>
+
+      <a href="experiences.html" class="experience-link">Link to Experiences →</a>
+    </section>
+
+    <section class="place-section">
+      <h2>Mohammad Al-Amin Mosque</h2>
+
+      <div class="multi-slider">
+        <button class="arrow left" onclick="slideGallery(this, -1)">❮</button>
+        <div class="multi-slider-track"> 
+          <img src="/images/beirut/alamin1.jpg" alt="alamin">
+          <img src="/images/beirut/alamin2.jpg" alt="alamin">
+          <img src="/images/beirut/alamin5.jpg" alt="alamin">
+          <img src="/images/beirut/alamin4.jpg" alt="alamin">
+          <img src="/images/beirut/alamin3.jpg" alt="alamin">
+          <img src="/images/beirut/alamin8.jpg" alt="alamin">
+        </div>
+
+        <button class="arrow right" onclick="slideGallery(this, 1)">❯</button>
+      </div>
+
+      <p class="place-description">
+        The Mohammad Al-Amin Mosque, also referred to as the Blue Mosque, is a Sunni Mosque, located in downtown Beirut, Lebanon. In the 19th century, a zawiya was built on this site. Decades of preparation to obtain sufficient land adjacent to the old Zawiya led finally to the building of the new mosque.
+      </p>
+
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.7852195475075!2d35.503692375553406!3d33.895184973216494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f16e408ee8643%3A0xb789bd61b173f6e1!2sMohammad%20Al%20Amin%20Mosque!5e0!3m2!1sen!2slb!4v1761717191238!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          width="600"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <a href="experiences.html" class="experience-link">Link to Experiences →</a>
+    </section>
+
+
+    <section class="place-section">
+      <h2>Saint George Maronite Cathedral</h2>
+
+      <div class="multi-slider">
+        <button class="arrow left" onclick="slideGallery(this, -1)">❮</button>
+        <div class="multi-slider-track"> 
+          <img src="/images/beirut/cathedral4.jpg" alt="Raouche 1">
+          <img src="/images/beirut/cathedral5.jpg" alt="Raouche 1">
+          <img src="/images/beirut/cathedral2.jpg" alt="Raouche 1">
+          <img src="/images/beirut/cathedral3.jpg" alt="Raouche 1">
+          
+        </div>
+
+        <button class="arrow right" onclick="slideGallery(this, 1)">❯</button>
+      </div>
+
+      <p class="place-description">
+        Saint George Maronite Cathedral is the cathedral of the Maronite Catholic Archeparchy of Beirut, Archdiocese of the city of Beirut, Lebanon. Its construction, with a Neoclassical facade, interior and plan inspired by the Basilica di Santa Maria Maggiore, began in 1884 and ended in 1894.
+      </p>
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.7874980604824!2d35.505306300000015!3d33.89512629999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f16e6bdab8937%3A0x6d36094e9694fba5!2sSaint%20George%E2%80%99s%20Maronite%20Cathedral!5e0!3m2!1sen!2slb!4v1761717480990!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        width="600"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <a href="experiences.html" class="experience-link">Link to Experiences →</a>
+    </section>
+
+
+    <section class="place-section">
+      <h2>Saint George Greek Orthodox Cathedral</h2>
+      <div class="multi-slider">
+        <button class="arrow left" onclick="slideGallery(this, -1)">❮</button>
+          <div class="multi-slider-track"> 
+            <img src="/images/beirut/gcath1.jpg" alt="Raouche 1">
+            <img src="/images/beirut/gcath2.jpg" alt="Raouche 1">
+            <img src="/images/beirut/gcath3.jpg" alt="Raouche 1">
+          </div>
+        <button class="arrow right" onclick="slideGallery(this, 1)">❯</button>
+      </div>
+
+      <p class="place-description">
+        Saint George Greek Orthodox Cathedral is the seat of the Greek Orthodox Metropolitan bishop of the Greek Orthodox Archdiocese of Beirut and its dependencies. It is the city's oldest extant church: it has been built over the disappeared Anastasi Romano-Byzantine Cathedral.
+      </p>
+
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.7374053424915!2d35.504978099999995!3d33.896416200000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f16e6bc5514a3%3A0x1248b49fb0a602b0!2sSaint%20George%20Greek%20Orthodox%20Cathedral!5e0!3m2!1sen!2slb!4v1761717676277!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          width="600"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"> 
+        </iframe>
+      </div>
+
+      <a href="experiences.html" class="experience-link">Link to Experiences →</a>
+    </section>
+
+
+    <section class="place-section">
+      <h2>Hamra</h2>
+      <div class="multi-slider">
+        <button class="arrow left" onclick="slideGallery(this, -1)">❮</button>
+          <div class="multi-slider-track"> 
+            <img src="/images/beirut/hamra1.jpg" alt="Raouche 1">
+            <img src="/images/beirut/hamra2.jpg" alt="Raouche 1">
+            <img src="/images/beirut/hamra3.jpg" alt="Raouche 1">
+            <img src="/images/beirut/hamra6.jpg" alt="Raouche 1">
+            <img src="/images/beirut/hamra4.jpg" alt="Raouche 1">
+          </div>
+        <button class="arrow right" onclick="slideGallery(this, 1)">❯</button>
+      </div>
+
+      <p class="place-description">
+        Hamra in Beirut features a vibrant and varied nightlife with a concentration of pubs, cafes, and restaurants, offering a mix of casual, lively, and laid-back atmospheres.
+      </p>
+
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.742745176448!2d35.483027400000005!3d33.8962787!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f172a49fba87f%3A0xcc765813738ce242!2sHamra%2C%20Bayrut!5e0!3m2!1sen!2slb!4v1761717869989!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          width="600"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <a href="experiences.html" class="experience-link">Link to Experiences →</a>
+    </section>
+
+    <section class="place-section">
+      <h2>Gemmayzeh</h2>
+
+      <div class="multi-slider">
+        <button class="arrow left" onclick="slideGallery(this, -1)">❮</button>
+        <div class="multi-slider-track"> 
+          <img src="/images/beirut/gem1.jpg" alt="Raouche 1">
+          <img src="/images/beirut/gem2.jpg" alt="Raouche 1">
+          <img src="/images/beirut/gem4.jpg" alt="Raouche 1">
+          <img src="/images/beirut/gem5.jpg" alt="Raouche 1">      
+          <img src="/images/beirut/gem6.jpg" alt="Raouche 1">      
+
+        </div>
+
+        <button class="arrow right" onclick="slideGallery(this, 1)">❯</button>
+      </div>
+
+      <p class="place-description">
+        Gemmayzeh's nightlife revolves around its central thoroughfare, Rue Gouraud, a vibrant street lined with bars, restaurants, cafes, and art galleries, many housed in classic French-era buildings.
+      </p> 
+
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.7403199233177!2d35.51022329999999!3d33.896341149999984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f16e4eb11a357%3A0xb3a3442d073ddf36!2sGemmayzeh%2C%20Beirut!5e0!3m2!1sen!2slb!4v1761718067555!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          width="600"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>    
+
+      <a href="experiences.html" class="experience-link">Link to Experiences →</a>
+    </section>
+
+
+
+    <section class="place-section">
+      <h2>Zaituna Bay</h2>
+      <div class="multi-slider">
+        <button class="arrow left" onclick="slideGallery(this, -1)">❮</button>
+          <div class="multi-slider-track"> 
+            <img src="/images/beirut/zaituna1.jpg" alt="Raouche 1">
+            <img src="/images/beirut/zaituna2.jpg" alt="Raouche 1">
+            <img src="/images/beirut/zaituna3.jpg" alt="Raouche 1">
+            <img src="/images/beirut/zaituna4.jpg" alt="Raouche 1">
+            <img src="/images/beirut/zaituna5.jpg" alt="Raouche 1">
+          </div>
+        <button class="arrow right" onclick="slideGallery(this, 1)">❯</button>
+      </div>
+
+      <p class="place-description">
+      Zaitunay Bay is a modern, upscale waterfront destination in Beirut, Lebanon, located at the city's marina. Known for its lively atmosphere and stunning views, it is a popular spot for both locals and tourists. The area features a mix of restaurants, cafes, and retail shops, with public promenades for walking. 
+      </p>
+      
+    
+
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.511215765295!2d35.4982005!3d33.9022401!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f16c2c5c430e5%3A0xa97c7dfbc9de573b!2sZaitunay%20Bay!5e0!3m2!1sen!2slb!4v1761718227671!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          width="600"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <a href="experiences.html" class="experience-link">Link to Experiences →</a>
+    </section>   
+
+    <footer id="contact-us">
+     <p>Email: info@explorelebanon.com</p> 
+     <p>Phone:+961 70 000 000</p>
+      <p>© 2025 Lebanon Tourism. All rights reserved.</p>
+    </footer>
+    
+        
+    <script>
+      function toggleMenu() {
+      document.getElementById('main-menu').classList.toggle('show');}
+
+      function slideGallery(btn, direction) {
+      const slider = btn.parentElement;
+      const track = slider.querySelector(".multi-slider-track");
+
+      const imgWidth = slider.querySelector("img").clientWidth + 15; // includes gap
+      const visible = 3; // number of images shown
+      const total = slider.querySelectorAll("img").length;
+
+      // store current scroll index
+      if (!slider.dataset.index) slider.dataset.index = 0;
+
+      let index = parseInt(slider.dataset.index);
+      index += direction;
+
+      // prevent sliding beyond images
+      if (index < 0) index = 0;
+      if (index > total - visible) index = total - visible;
+
+      slider.dataset.index = index;
+
+      track.style.transform = `translateX(${-index * imgWidth}px)`;
+      }
+
+    </script>
+  </body>
+</html>

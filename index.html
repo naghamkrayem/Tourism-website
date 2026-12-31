@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/index.css">
+    <title>Home</title>
+</head>
+<body>        
+    <header>   
+        <nav class="navbar">
+          <div id="logo"> 
+            <a href="index.html"> <img src="../images/logo.png" alt="logo" height="80px"> </a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()"> ☰ </div>
+            <ul class="menu" id="main-menu"> 
+                <li> <a href="index.html">Home </a></li>
+                <li> <a href="#about-us">About Us </a></li>
+                <li class="submenu"> <a href="htmlp/destination.html" onclick="toggleSubMenu(event)"> Destinations </a>  
+                    <ul class="sub"> 
+                        <li> <a href="htmlp/mount.html">Mount Lebanon </a></li>
+                        <li> <a href="htmlp/beirut.html">Beirut </a></li>
+                        <li> <a href="htmlp/south.html">South </a></li>
+                        <li> <a href="htmlp/north.html">North </a></li>
+                        <li> <a href="htmlp/beqaa.html">Bekaa </a></li>
+                    </ul>
+                </li>
+                <li class="has-submenu"> <a href="htmlp/experience.html" onclick="toggleSubMenu(event)">Experiences</a> 
+                    <ul class="sub"> 
+                        <li> <a href="htmlp/food&cuisine.html">Food & Cuisine </a> </li>
+                        <li> <a href="htmlp/culture&traditions.html">Culture & Traditions </a></li>
+                        <li> <a href="htmlp/outdooradventure.html">Outdoor Adventures </a> </li>
+                        <li> <a href="htmlp/souvenir.html">Shopping & Souvenirs </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu"> <a href="htmlp/plan.html" onclick="toggleSubMenu(event)">Plan Your Trip </a> 
+                    <ul class="sub"> 
+                        <li> <a href="htmlp/travel.html">Travel Tips & Safety </a> </li>
+                        <li> <a href="htmlp/transportation.html">Transportation & Accommodation Guide </a> </li>
+                        <li> <a href="htmlp/itinery.html">Itinerary Ideas </a> </li>
+                    </ul>
+                </li>
+                 <li> <a href="/htmlp/contact.html"> Contact Us </a> </li>
+            </ul>
+            
+        </nav>
+    </header>
+
+    <section class="banner"> 
+      <h1 class="message"> Discover Lebanon with us </h1>
+      <p id="text"> Explore breathtaking sights and unforgettable journeys.</p>
+    </section>
+
+    <section class="about-us" id="about-us">
+      <div class="about-container"> 
+        <div class="about-text">
+          <h3>About Us</h3>
+          <h2>Discover The Wonderful Experience</h2>
+          <p>At Explore Lebanon, we transform travel into unforgettable experiences. From the vibrant nightlife of Beirut, to the serene beaches of the South, the majestic mountains of Mount Lebanon, the historic charm of the North, and the lush beauty of the Bekaa Valley every corner of Lebanon has a story to tell.</p>
+          <ul>
+            <li>✓ Handpicked destinations across all Lebanese regions</li>
+            <li>✓ Local insights and authentic cultural experiences</li>
+            <li>✓ Modern travel tips and personalized itineraries</li>
+            <li>✓ A journey designed for memories that last</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img src="images/soura.jpg" alt="Adventure Experience">
+        </div>
+       </div>
+    </section>
+
+
+    <section class="featured">
+      <h2> Popular Destinations </h2>
+      <div class="cards"> 
+        <div class="card"> 
+          <a href="htmlp/beirut.html#raouche"> <img src="images/beirut/raouche3.jpg" alt="raouche"> </a> 
+          <h3> Raouche </h3>
+        </div>
+        <div class="card">
+          <a href="htmlp/mount.html#harissa"> <img src="images/mount/harissa6.jpg" alt="harissa"> </a>
+          <h3> Our Lady of Lebanon </h3>
+        </div>
+        <div class="card"> 
+          <a href="htmlp/beqaa.html#baalbek"> <img src="images/beqaa/baalbek.jpg" alt="baalbek-temples"> </a>
+          <h3> Baalbek Temples </h3>
+        </div>
+        <div class="card"> 
+          <a href="htmlp/mount.html#jeita"> <img src="images/mount/jeita.jpg" alt="jeita grotto"> </a>
+          <h3> Jeita Grotto </h3>
+        </div>
+      </div>
+    </section>    
+
+    <div id="vid">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/coIXMyWzpAU?si=VN16vLVCNefFX6RJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <p> Discover Lebanon with us! </p>
+
+
+    <footer id="contact-us">
+     <p>Email: info@explorelebanon.com</p>
+     <p>Phone:+961 70 000 000</p>
+      <p>© 2025 Lebanon Tourism. All rights reserved.</p>
+    </footer>
+    
+    <script>
+      function toggleMenu() {
+      document.getElementById('main-menu').classList.toggle('show');}
+    </script>
+  </body>
+</html>

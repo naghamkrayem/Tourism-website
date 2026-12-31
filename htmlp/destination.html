@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/destination.css">
+    <title>Destination</title>
+</head>
+<body>          
+      <header>         
+        <nav class="navbar"> 
+          <div id="logo">
+             <a href="../index.html"> <img src="../images/logo.png" alt="logo" height="80px"> </a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()"> ☰ </div>
+            <ul class="menu" id="main-menu"> 
+                <li> <a href="../index.html">Home </a>  </li>
+                <li> <a href="../index.html#about-us">About Us </a> </li>
+                <li class="has-submenu"> <a href="../htmlp/destination.html" onlick="toggleSubMenu(event)"> Destinations </a>  
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/mount.html">Mount Lebanon </a> </li>
+                        <li> <a href="../htmlp/beirut.html">Beirut </a> </li>
+                        <li> <a href="../htmlp/south.html">South </a> </li>
+                        <li> <a href="../htmlp/north.html">North </a> </li>
+                        <li> <a href="../htmlp/beqaa.html">Bekaa </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu"> <a href="../htmlp/experience.html" onclick="toggleSubMenu(event)">Experiences</a> 
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/food&cuisine.html">Food & Cuisine </a> </li>
+                        <li> <a href="../htmlp/culture&traditions.html">Culture & Traditions </a></li>
+                        <li> <a href="../htmlp/outdooradventure.html">Outdoor Adventures </a> </li>
+                        <li> <a href="../htmlp/souvenir.html">Shopping & Souvenirs </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu">
+                    <a href="../htmlp/plan.html" onclick="toggleSubMenu(event)">Plan Your Trip</a>
+                    <ul class="sub">
+                      <li><a href="../htmlp/travel.html">Travel Tips & Safety</a></li>
+                      <li><a href="../htmlp/transportation.html">Transportation & Accommodation Guide</a></li>
+                      <li><a href="../htmlp/itinery.html">Itinerary Ideas</a></li>
+                    </ul>
+                </li>
+                <li> <a href="../htmlp/contact.html"> Contact Us </a> </li>
+            </ul>
+        </nav>
+      </header>
+    
+      <section class="destinations">
+        <h2>Featured Destinations</h2>
+        <div class="cards">
+            <a href="../htmlp/beirut.html" class="card-link">
+              <div class="card">
+                <img src="../images/beirut/raouche6.jpg" alt="Beirut">
+                <h3>Beirut</h3>
+                <p>Beirut, the vibrant capital of Lebanon, is the heart of culture, nightlife, and cuisine.</p>
+              </div>
+            </a>
+            <a href="../htmlp/mount.html" class="card-link">
+              <div class="card">    
+                <img src="../images/mount/mount2.jpg" alt="Mount Lebanon">
+                <h3>Mount Lebanon</h3>
+                <p>Mount Lebanon is known for its breathtaking mountains, ancient cedar forests, and charming villages.It’s a place where history, spirituality, and nature blend beautifully.</p>
+              </div>
+            </a>
+            <a href="../htmlp/north.html" class="card-link">
+              <div class="card">
+                <img src="../images/north/north1.jpg" alt="North Lebanon">
+                <h3>North Lebanon</h3>
+                <p>North Lebanon offers a rich mix of culture and landscape, historic souks to the snow-capped peaks of the Cedars and the coastal charm.</p>
+              </div>
+            </a>
+            <a href="../htmlp/south.html" class="card-link">
+              <div class="card">
+                <img src="../images/south/south1.jpg" alt="South Lebanon">
+                <h3>South Lebanon</h3>
+                <p>Experience ancient ruins, charming villages, and Mediterranean coastlines.</p>
+              </div>
+            </a>
+            <a href="../htmlp/beqaa.html" class="card-link"> 
+              <div class="card">
+                <img src="../images/beqaa/bekaa1.jpg" alt="Bekaa">
+                <h3>Bekaa Valley</h3>
+                <p>The Beqaa Valley is Lebanon’s fertile heart home to vineyards, farmlands, and the majestic Roman temples of Baalbek. It’s where tradition meets natural abundance.</p>
+              </div>
+            </a>  
+        </div>
+      </section>
+
+
+    <footer id="contact-us">
+      <p>Email: info@explorelebanon.com</p>
+      <p>Phone:+961 70 000 000</p>
+      <p>© 2025 Lebanon Tourism. All rights reserved.</p>
+    </footer>
+    
+    
+    <script>
+     function toggleMenu() {
+     document.getElementById('main-menu').classList.toggle('show');
+     }
+    </script>
+  </body>
+</html>

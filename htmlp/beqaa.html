@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/beqaa.css">
+    <title>Beqaa</title>
+</head>
+<body>
+    <header> 
+        <nav class="navbar">   
+          <div id="logo">
+             <a href="../index.html"> <img src="../images/logo.png" alt="logo" height="80px"> </a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()"> ☰ </div>
+            <ul class="menu" id="main-menu"> 
+                <li> <a href="../index.html">Home </a>  </li>
+                <li> <a href="../index.html#about-us">About Us </a> </li>
+                <li class="has-submenu"> <a href="../htmlp/destination.html" onlick="toggleSubMenu(event)"> Destinations </a>  
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/mount.html">Mount Lebanon </a> </li>
+                        <li> <a href="../htmlp/beirut.html">Beirut </a> </li>
+                        <li> <a href="../htmlp/south.html">South </a> </li>
+                        <li> <a href="../htmlp/north.html">North </a> </li>
+                        <li> <a href="../htmlp/beqaa.html">Bekaa </a> </li>
+                    </ul>
+                </li>  
+                <li class="has-submenu"> <a href="../htmlp/experience.html" onclick="toggleSubMenu(event)">Experiences</a> 
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/food&cuisine.html">Food & Cuisine </a> </li>
+                        <li> <a href="../htmlp/culture&traditions.html">Culture & Traditions </a></li>
+                        <li> <a href="../htmlp/outdooradventure.html">Outdoor Adventures </a> </li>
+                        <li> <a href="../htmlp/souvenir.html">Shopping & Souvenirs </a> </li>
+                    </ul>
+                </li>
+              <li class="has-submenu">
+                    <a href="../htmlp/plan.html" onclick="toggleSubMenu(event)">Plan Your Trip</a>
+                    <ul class="sub">
+                      <li><a href="../htmlp/travel.html">Travel Tips & Safety</a></li>
+                      <li><a href="../htmlp/transportation.html">Transportation & Accommodation Guide</a></li>
+                      <li><a href="../htmlp/itinery.html">Itinerary Ideas</a></li>
+                    </ul>
+                </li>
+                 <li> <a href="../htmlp/contact.html"> Contact Us </a> </li>
+            </ul>
+            
+        </nav>  
+    </header>
+
+    <h1 class="title"> Destinations: Beqaa</h1>
+
+    <section class="places">
+
+      <div class="place-box">
+       <img src="../images/beqaa/anjar1.jpg" alt="anjar">
+        <h2>Anjar</h2>
+        <p>The City of Anjar, in the eastern part of the valley, has a predominately Armenian Lebanese population. It is famous for its 8th century Umayyad city. </p>
+        <div class="map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26546.15367465894!2d35.9312073!3d33.72785415!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1518cd4693a577a3%3A0x3ad37a3f1396734a!2sAanjar!5e0!3m2!1sen!2slb!4v1762355947689!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <a href="experience.html" class="btn">Discover Experience →</a>
+      </div>
+
+       <div class="place-box">
+        <img src="../images/beqaa/baalbek2.jpg" alt="baalbek">
+        <h2 id="baalbek" >Baalbek</h2>
+        <p>Baalbek is a city in Lebanon's Beqaa Valley, internationally renowned for its colossal and well-preserved Roman temple ruins.</p>
+        <div class="map">
+         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13230.099073396843!2d36.2116137!3d34.004738499999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1518a17d7177e915%3A0xc0d03df81962b370!2sBaalbek!5e0!3m2!1sen!2slb!4v1762357466336!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <a href="experience.html" class="btn">Discover Experience →</a>
+      </div>
+      
+       <div class="place-box">
+       <img src="../images/beqaa/hermel1.jpg" alt="">
+        <h2>Hermel</h2>
+        <p>Hermel is a town in the Baalbek-Hermel Governorate, Lebanon, known for its rich archaeological heritage and as a hub for outdoor activities, particularly water sports on the Orontes (Assi) River. </p>
+        <div class="map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26336.411135138886!2d36.39206505!3d34.40003965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x152243821727035f%3A0x50929a8b402e4129!2sGreater%20Hermel!5e0!3m2!1sen!2slb!4v1762357532363!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+       <a href="experience.html" class="btn">Discover Experience →</a>
+      </div>
+
+      <div class="place-box">
+        <img src="../images/beqaa/rashaya1.jpg" alt="rashaya">
+        <h2> Rashaya </h2>
+        <p>The Rashaya Citadel or Citadel of Independence is a national monument, in Lebanon. It was built as a palace by the Shihab family in the 18th century, was used by the French Mandate, and is now stationed by the Lebanese Armed Forces. </p>
+
+        <div class="map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3327.0509275249365!2d35.841690299999996!3d33.5000521!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151ed3f1268576a9%3A0x8d0f9d83a169bdd9!2sRachaya%20Citadel%20(Citadel%20of%20Independence)!5e0!3m2!1sen!2slb!4v1762349888875!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <a href="experience.html" class="btn">Go to Experience →</a>
+      </div>
+
+      <div class="place-box">
+        <img src="../images/beqaa/zahle1.jpg" alt="Zahle">
+        <h2>Zahlé City</h2>
+        <p>Known as the City of Wine and Poetry, Zahlé combines natural beauty, cultural charm, and delicious Lebanese cuisine.</p>
+        <div class="map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d53019.962498996094!2d35.8905848!3d33.84461775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f351ed6742db9%3A0x36bc37df4214acaa!2zWmFobMOp!5e0!3m2!1sen!2slb!4v1762357727852!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <a href="experience.html" class="btn">Discover Experience →</a>
+      </div>
+
+      <div class="place-box">
+       <img src="../images/beqaa/lake1.jpg" alt="lake qaraoun">
+       <h2>Lake qaraoun</h2>
+        <p>Lake Qaraoun is the largest artificial lake and freshwater body in Lebanon, located in the southern Beqaa Valley. It was created in 1959 by constructing the 61-meter-high Qaraoun Dam on the Litani River, the country's longest river.</p>
+        <div class="map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d53182.852638436474!2d35.6981506!3d33.5812111!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151ed99e2f8570d1%3A0x5106c0408cc4b2c7!2sLake%20Qaraoun!5e0!3m2!1sen!2slb!4v1762357747035!5m2!1sen!2slb" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <a href="experience.html" class="btn">Discover Experience →</a>
+      </div>
+
+    </section>  
+
+    <footer id="contact-us">
+     <p>Email: info@explorelebanon.com</p>
+      <p>Phone:+961 70 000 000</p>
+     <p>© 2025 Lebanon Tourism. All rights reserved.</p>
+      </footer>
+    
+      
+    <script>
+      function toggleMenu() {
+      document.getElementById('main-menu').classList.toggle('show');
+      }
+    </script>
+  </body>
+</html>

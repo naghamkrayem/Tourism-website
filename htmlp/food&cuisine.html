@@ -1,0 +1,191 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/project.css">
+    <link rel="stylesheet" href="../css/food&cuisine.css">
+    <title>food&cuisine</title>
+</head>
+<body>       
+     <header>     
+        <nav class="navbar">   
+          <div id="logo">
+             <a href="../index.html"> <img src="../images/logo.png" alt="logo" height="80px"> </a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()"> ☰ </div>
+            <ul class="menu" id="main-menu"> 
+                <li> <a href="../index.html">Home </a>  </li>
+                <li> <a href="../index.html#about-us">About Us </a> </li>
+                <li class="has-submenu"> <a href="../htmlp/destination.html" onlick="toggleSubMenu(event)"> Destinations </a>  
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/mount.html">Mount Lebanon </a> </li>
+                        <li> <a href="../htmlp/beirut.html">Beirut </a> </li>
+                        <li> <a href="../htmlp/south.html">South </a> </li>
+                        <li> <a href="../htmlp/north.html">North </a> </li>
+                        <li> <a href="../htmlp/beqaa.html">Bekaa </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu"> <a href="../htmlp/experience.html" onclick="toggleSubMenu(event)">Experiences</a> 
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/food&cuisine.html">Food & Cuisine </a> </li>
+                        <li> <a href="../htmlp/culture&traditions.html">Culture & Traditions </a></li>
+                        <li> <a href="../htmlp/outdooradventure.html">Outdoor Adventures </a> </li>
+                        <li> <a href="../htmlp/souvenir.html">Shopping & Souvenirs </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu">
+                    <a href="../htmlp/plan.html" onclick="toggleSubMenu(event)">Plan Your Trip</a>
+                    <ul class="sub">
+                      <li><a href="../htmlp/travel.html">Travel Tips & Safety</a></li>
+                      <li><a href="../htmlp/transportation.html">Transportation & Accommodation Guide</a></li>
+                      <li><a href="../htmlp/itinery.html">Itinerary Ideas</a></li>
+                    </ul>
+                </li>
+                <li> <a href="../htmlp/contact.html"> Contact Us </a> </li>
+            </ul>
+        </nav>
+      </header>
+    
+
+
+    <section class="intro">
+        <video autoplay muted loop playsinline class="background-video">
+           <source src="data:image/jpeg;base64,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" width="100%" controls="" controlslist="nodownload" muted="1" loop="" class="w-full h-full" autoplay="" preload="auto" disableremoteplayback="true"><source src="https://dm0qx8t0i9gc9.cloudfront.net/watermarks/video/EeN01lAOxijss6byx/videoblocks-629684420c16716ceece6fb6_bwgits_m5c__3008e64584805ce202d69347af368bec__P360.mp4" type="video/mp4">
+        </video>
+        <div class="intro-content">
+          <h1>A Taste of Lebanon</h1>
+          <p>From mountain kitchens to coastal tables savor the flavors that tell our story.</p>
+       </div>
+    </section>
+
+    <section class="story">
+      <div class="text">
+        <h2>Iconic Flavors</h2>
+        <p>Enjoy the smoky aroma of grilled kebabs, the crunch of freshly baked manakish, 
+        and the richness of hummus and tabbouleh simple ingredients turned into art.</p>
+      </div>
+    </section>
+
+    <section class="place">
+     <div class="image-gallery">
+        <img src="../images/food/fattoush.jpg" alt="fattoush">
+        <img src="../images/food/taboule.jpg" alt="taboule">
+        <img src="../images/food/frake.jpg" alt="frake">
+        <img src="../images/food/kebe.jpg" alt="kebbe">
+        <img src="../images/food/humus.jpg" alt="hummus">
+        <img src="../images/food/mtabal.jpg" alt="mtabal">
+        <img src="../images/food/kebeblaban.jpg" alt="kebe blaban">
+        <img src="../images/food/kousa.jpg" alt="kousa blaban">
+        <img src="../images/food/shawarma.jpg" alt="shawarma">
+        <img src="../images/food/chickenshawarma.jpg" alt="chicken shawarma">
+        <img src="../images/food/beefshawarma.jpg" alt="beef shawarma">
+        <img src="../images/food/mashewe.jpg" alt="mashewe">
+        <img src="../images/food/tawouk.jpg" alt="tawouk">
+        <img src="../images/food/lahme.jpg" alt="lahme">
+        <img src="../images/food/mjadara.jpg" alt="mjadara">
+        <img src="../images/food/batataharra.jpg" alt="batataharra">
+        <img src="../images/food/mahashe.jpg" alt="mahashe">
+        <img src="../images/food/kabse.jpg" alt="">
+        <img src="../images/food/rezaadjej.jpg" alt="">
+        <img src="../images/food/mloukhiye.jpg" alt="">
+      </div>
+    </section>   
+
+   <section class="story">
+     <div class="text">
+       <h2>Lebanese Breakfast </h2>
+       <p>A Lebanese breakfast is a vibrant and comforting spread that brings together fresh labneh drizzled with olive oil, 
+       warm za’atar manakish, creamy hummus, and hearty foul moudammas. Served alongside olives, tomatoes, cucumbers, and mint, 
+       it’s a simple yet rich experience that reflects the warmth, hospitality, and authentic flavors of Lebanese tradition.</p>
+      </div>
+      <section class="place">
+          <div class="image-gallery">
+            <img src="../images/food/manaish.jpg" alt="manaish">
+            <img src="../images/food/foul.jpg" alt="foul">
+            <img src="../images/food/food.jpg" alt="breakfast">
+            <img src="../images/food/manaish2.jpg" alt="manaish">
+            <img src="../images/food/balila.jpg" alt="balila">
+            <img src="../images/food/eggs.jpg" alt="eggs">
+            <img src="../images/food/breakfast.jpg" alt="breakfast">
+            <img src="../images/food/fatte.jpg" alt="fatte">
+            <img src="../images/food/falafel.jpg" alt="falafel">
+            <img src="../images/food/jebne.jpg" alt="">
+            <img src="../images/food/mouajanet.jpg" alt="">
+            <img src="../images/food/sfiha.jpg" alt="">
+            <img src="../images/food/lahmebajin.jpg" alt="">
+            <img src="../images/food/labne.jpg" alt="">
+            <img src="../images/food/knefe.jpg" alt="">
+            <img src="../images/food/mouajanet2.jpg" alt="">
+            <img src="../images/food/kaake.jpg" alt="">
+            <img src="../images/food/saj.jpg" alt="">
+            <img src="../images/food/knefe2.jpg" alt="">
+            <img src="../images/food/zaatar.jpg" alt="">
+         </div>
+      </section>
+    </section>  
+
+
+    <section class="place-section">
+      <div class="multi-slider">
+        <button class="arrow left" onclick="slideGallery(this, -1)">❮</button>
+          <div id="grid" class="multi-slider-track"> 
+            <img src="../images/food/baklwa2.jpg" alt="Baklava">
+            <img src="../images/food/attayif.jpg" alt="Atayef">
+            <img src="../images/food/maamoul.jpg" alt="Maamoul">
+            <img src="../images/food/mouhallabie.jpg" alt="Mouhallabieh">
+            <img src="../images/food/layali.jpg" alt="Layali Lobnan">
+            <img src="../images/food/halaweteljebn.jpg" alt="">
+            <img src="../images/food/sweet.jpg" alt="">
+            <img src="../images/food/atayif.jpg" alt="">
+            <img src="../images/food/madlou2a.jpg" alt="">
+          </div>
+        <button class="arrow right" onclick="slideGallery(this, 1)">❯</button>
+      </div>
+    </section>
+
+
+    <section class="location">
+      <h2>Where to Taste It</h2>
+      <p>Visit local restaurants and souks across Lebanon to experience authentic flavors crafted with love.</p>
+      <a href="destination.html" class="btn">Discover Destinations</a>
+    </section>
+
+
+    <footer id="contact-us">
+      <p>Email: info@explorelebanon.com</p>
+      <p>Phone:+961 70 000 000</p>
+      <p>© 2025 Lebanon Tourism. All rights reserved.</p>
+    </footer>
+    
+    
+    <script>
+      function toggleMenu() {
+      document.getElementById('main-menu').classList.toggle('show');
+      }
+
+     function slideGallery(btn, direction) {
+       const slider = btn.parentElement;
+       const track = slider.querySelector(".multi-slider-track");
+
+       const imgWidth = slider.querySelector("img").clientWidth + 15; // includes gap
+       const visible = 3; // number of images shown
+       const total = slider.querySelectorAll("img").length;
+
+       // store current scroll index
+      if (!slider.dataset.index) slider.dataset.index = 0;
+
+       let index = parseInt(slider.dataset.index);
+       index += direction;
+
+       // prevent sliding beyond images
+      if (index < 0) index = 0;
+      if (index > total - visible) index = total - visible;
+
+      slider.dataset.index = index;
+
+      track.style.transform = `translateX(${-index * imgWidth}px)`;
+     }
+    </script>
+ </body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/contact.css">
+    <title>contact-us</title>
+</head>
+<body>     
+    <header>        
+        <nav class="navbar"> 
+          <div id="logo">
+             <a href="../index.html"> <img src="../images/logo.png" alt="logo" height="80px"> </a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()"> ☰ </div>
+            <ul class="menu" id="main-menu"> 
+                <li> <a href="../index.html">Home </a>  </li>
+                <li> <a href="../index.html#about-us">About Us </a> </li>
+                <li class="has-submenu"> <a href="../htmlp/destination.html" onlick="toggleSubMenu(event)"> Destinations </a>  
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/mount.html">Mount Lebanon </a> </li>
+                        <li> <a href="../htmlp/beirut.html">Beirut </a> </li>
+                        <li> <a href="../htmlp/south.html">South </a> </li>
+                        <li> <a href="../htmlp/north.html">North </a> </li>
+                        <li> <a href="../htmlp/beqaa.html">Bekaa </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu"> <a href="../htmlp/experience.html" onclick="toggleSubMenu(event)">Experiences</a> 
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/food&cuisine.html">Food & Cuisine </a> </li>
+                        <li> <a href="../htmlp/culture&traditions.html">Culture & Traditions </a></li>
+                        <li> <a href="../htmlp/outdooradventure.html">Outdoor Adventures </a> </li>
+                        <li> <a href="../htmlp/souvenir.html">Shopping & Souvenirs </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu">
+                    <a href="../htmlp/plan.html" onclick="toggleSubMenu(event)">Plan Your Trip</a>
+                    <ul class="sub">
+                      <li><a href="../htmlp/travel.html">Travel Tips & Safety</a></li>
+                      <li><a href="../htmlp/transportation.html">Transportation & Accommodation Guide</a></li>
+                      <li><a href="../htmlp/itinery.html">Itinerary Ideas</a></li>
+                    </ul>
+                </li>
+                <li> <a href="../htmlp/contact.html"> Contact Us </a> </li>
+            </ul>
+        </nav>
+      </header>
+
+   <div class="intro">Have questions or want to get in touch? Our team is here to help! We appreciate you visiting our website and taking the time to explore our contact page.</div>
+
+    <section class="contact-container">
+      <div class="contact-card">
+       <h2>✉ Email</h2>
+       <p><a href="mailto:info@explorelebanon.com">info@explorelebanon.com</a></p>
+      </div>
+
+      <div class="contact-card">
+       <h2>📞 Phone</h2>
+       <p><a href="tel:+96170000000">+961 70 000 000</a></p>
+      </div>
+
+      <div class="contact-card">
+        <h2>📍 Visit Us</h2>
+        <p>Beirut, Lebanon</p>
+      </div>
+
+      <div class="contact-card">
+        <h2>📘 Social Media</h2>
+        <p>
+         <a href="https://www.facebook.com/LebanonTourism/">Facebook</a> | 
+         <a href="https://www.instagram.com/visitlebanonofficial/?hl=en">Instagram</a> | 
+         <a href="https://x.com/visitlbofficial/status/1191635414429372416">Twitter</a>
+        </p>
+      </div>
+    </section>
+    
+
+    <footer>
+     <p>© 2025 Lebanon Tourism. All rights reserved.</p>
+    </footer>
+    
+     <script>
+      function toggleMenu() {
+      document.getElementById('main-menu').classList.toggle('show');
+      }
+    </script>
+  </body>
+</html>

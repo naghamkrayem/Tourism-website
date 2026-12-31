@@ -1,0 +1,302 @@
+*{
+  box-sizing: border-box;
+}  
+    
+body{
+  margin: 0;
+  font-size: 20px;
+  background-color: white ;
+  font-family: 'Trebuchet MS';
+}     
+    
+header{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: rgba(230, 221, 221, 0.8);
+  height: 5em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 25px 0;
+  transition: background 0.5s ease;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 85%;
+  max-width: 1200px;
+}
+
+.menu-toggle {
+  display: none; 
+  font-size: 2rem;
+  color: rgb(111, 64, 21);
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+
+.menu-toggle:hover {
+  color: #4B6043;
+}
+
+.menu{
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li{
+  position: relative;
+}
+
+.menu li a{
+  color: rgb(111, 64, 21);
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: opacity 0.5s ease;
+  text-decoration: none;
+  display: block;
+  letter-spacing: 1.5px;
+  transition: opacity 0.6s ease;
+}
+
+.menu li a:hover{
+  opacity: 0.6;
+}
+
+.menu li .sub{ 
+  list-style-type: none;
+  padding: 0;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: rgba(230, 221, 221, 0.8);
+  border-radius: 4px;
+  text-align: center;
+    
+}
+
+.sub li a {
+  display: block;
+  padding: 10px 20px;
+  color: #705041;
+}
+
+.menu li:hover .sub{
+  display: block;
+}
+
+.title{
+  margin-top: 5em;
+  margin-left: 1em;
+  color:  #705041;
+  text-align: center;
+}
+
+.places{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px 20px;
+  justify-content: space-evenly;
+}
+
+.place-card {
+  max-width: 600px;
+  min-height: 950px;
+  margin: 50px 20px;
+  padding: 30px;
+  background: #fffdf8;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.place-img {
+  width: 100%;
+  display: block;
+  padding: 0 35px;/*5%*/
+  border-radius: 16px;
+}
+
+
+.place-title {
+  margin-top: 25px;
+  font-size: 1.5em;
+  color: #60300F;
+  font-weight: bold;
+}
+
+
+.place-text {
+  text-align: center;
+  margin: 15px auto 30px;     
+  max-width: 750px;
+  font-size: 0.8em;
+  color: #445b3c;
+  line-height: 1.7;
+}
+
+
+.map iframe {
+  width: 85%;
+  height: 300px;
+  border: 0;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #a00000;    
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: 0.3s;
+  margin: 0 auto;
+}
+
+.btn:hover {
+  background: #7c0000;
+}
+
+footer {
+  background-color: rgba(230, 221, 221, 0.8);
+  font-size: 1em;
+  font-weight: 400;
+  text-align: center;
+  padding: 1em 0;
+  display: flex;
+  justify-content: center;
+  gap: 8em;  
+  flex-wrap: wrap;
+}
+footer p{
+  font-size: inherit;
+  font-weight: inherit;
+  color: rgb(111, 64, 21);
+  margin:0.4em;
+}
+
+
+@media only screen and (max-width:1300px) {
+  body {font-size: 15px;}
+  .place-card {
+    padding: 20px;
+  }
+
+  .place-title {
+    font-size: 1.7rem;
+    margin-top: 20px;
+  }
+
+  .place-text {
+    font-size: 1rem;
+    max-width: 90%;
+  }
+
+  .map iframe {
+    height: 250px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+  }
+
+  footer {
+        gap: 4em;
+        padding: 1.5em 0;
+    }
+}
+@media only screen and (max-width:850px) {
+  body {font-size: 15px;}
+  .menu-toggle {
+    display: block;     
+           
+  }
+  .menu {
+    display: none;       
+    flex-direction: column;
+    background-color: rgba(230, 221, 221, 0.95);
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+  }
+
+  .menu li .sub {
+    position: relative; 
+
+  } 
+  .menu li:hover  .sub {
+    display: block;
+  }
+  .menu li .sub li a:hover {
+    background-color: rgba(111, 64, 33, 0.15);
+  }
+
+  .menu.show {
+    display: flex; 
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5em;
+    padding: 1.2em 1em;
+  }
+
+  footer p {
+    margin: 0.3em 0;
+    width: 100%;
+    text-align: center;
+  }
+  
+}
+
+@media only screen and (max-width:768px) {
+  body {font-size: 13px;}
+  footer {
+    padding: 1em 0.8em;
+    font-size: 0.95em;
+  }
+    
+  footer p {
+    margin: 0.25em 0;
+  }
+}
+
+@media only screen and (max-width:749px) {
+  body {font-size: 15px;}
+  header{
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;}
+
+  footer {
+    padding: 1em;
+    background-color: rgba(230, 221, 221, 0.9);
+  }
+    
+
+  .place-card{
+    min-height: 550px;
+  }
+  }

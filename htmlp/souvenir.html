@@ -1,0 +1,104 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/souvenir.css">
+    <title>shopping&souvenir</title>
+</head>  
+<body>   
+     <header>        
+        <nav class="navbar">   
+          <div id="logo">
+             <a href="../index.html"> <img src="../images/logo.png" alt="logo" height="80px"> </a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()"> ☰ </div>
+            <ul class="menu" id="main-menu"> 
+                <li> <a href="../index.html">Home </a>  </li>
+                <li> <a href="../index.html#about-us">About Us </a> </li>
+                <li class="has-submenu"> <a href="../htmlp/destination.html" onlick="toggleSubMenu(event)"> Destinations </a>  
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/mount.html">Mount Lebanon </a> </li>
+                        <li> <a href="../htmlp/beirut.html">Beirut </a> </li>
+                        <li> <a href="../htmlp/south.html">South </a> </li>
+                        <li> <a href="../htmlp/north.html">North </a> </li>
+                        <li> <a href="../htmlp/beqaa.html">Bekaa </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu"> <a href="../htmlp/experience.html" onclick="toggleSubMenu(event)">Experiences</a> 
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/food&cuisine.html">Food & Cuisine </a> </li>
+                        <li> <a href="../htmlp/culture&traditions.html">Culture & Traditions </a></li>
+                        <li> <a href="../htmlp/outdooradventure.html">Outdoor Adventures </a> </li>
+                        <li> <a href="../htmlp/souvenir.html">Shopping & Souvenirs </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu">
+                    <a href="../htmlp/plan.html" onclick="toggleSubMenu(event)">Plan Your Trip</a>
+                    <ul class="sub">
+                      <li><a href="../htmlp/travel.html">Travel Tips & Safety</a></li>
+                      <li><a href="../htmlp/transportation.html">Transportation & Accommodation Guide</a></li>
+                      <li><a href="../htmlp/itinery.html">Itinerary Ideas</a></li>
+                    </ul>
+                </li>
+                <li> <a href="../htmlp/contact.html"> Contact Us </a> </li>
+            </ul>
+        </nav>
+      </header>
+    
+    <section class="intro">
+     <h1>Souvenirs of Lebanon</h1>
+     <p>From the artisan’s hands to your home each creation reflects Lebanon’s spirit, color, and craft. Every piece tells a story worth keeping.</p>
+    </section>
+
+    <section class="gallery">
+      <div class="gallery-item">
+       <img src="../images/souvenir/souk.jpg" alt="Souk Beirut">
+       <div class="text">Souk Jbeil where old meets new</div>
+      </div>
+      <div class="gallery-item">
+       <img src="../images/souvenir/craft2.jpg" alt="Handmade Pottery">
+       <div class="text">Handmade Pottery tradition in every curve</div>
+      </div>   
+      <div class="gallery-item">
+        <img src="../images/souvenir/coffee.jpg" alt="Traditional Lebanese Coffee Set">
+        <div class="text">A traditional coffee set that carries the aroma of Lebanese hospitality in every cup</div>
+      </div>   
+      <div class="gallery-item">
+        <img src="../images/souvenir/soap.jpg" alt="Tripoli Handsoap">
+        <div class="text">Artisanal soap from Tripoli—pure oils, ancient methods, and a fragrance of home</div>
+      </div>
+    </section>
+
+    <section class="tags">
+      <h2>What Makes Lebanese Souvenirs Special</h2>
+      <div class="tag-list">
+      <div class="tag">Handmade</div>
+      <div class="tag">Authentic</div>
+      <div class="tag">Traditional</div>
+      <div class="tag">Cultural</div>
+      <div class="tag">Local Materials</div>
+      <div class="tag">Heritage-Inspired</div>
+      <div class="tag">Eco-Friendly</div>
+      <div class="tag">Timeless</div>
+      </div>
+    </section>
+
+    <section class="location">
+      <p>Ready to explore Lebanon’s charming markets and artisan shops?</p>
+      <a href="destination.html">Discover Destination</a>
+    </section>
+
+    <footer id="contact-us">
+     <p>Email: info@explorelebanon.com</p>
+     <p>Phone:+961 70 000 000</p>
+     <p>© 2025 Lebanon Tourism. All rights reserved.</p>
+    </footer>
+    
+    <script>
+     function toggleMenu() {
+     document.getElementById('main-menu').classList.toggle('show');
+      }
+    </script>
+  </body>
+</html>

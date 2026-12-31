@@ -1,0 +1,155 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/transportation.css">
+    <title>transportantion&accommodation</title>
+</head>   
+<body>     
+     <header>     
+        <nav class="navbar">    
+          <div id="logo">
+             <a href="../index.html"> <img src="../images/logo.png" alt="logo" height="80px"> </a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()"> ☰ </div>
+            <ul class="menu" id="main-menu"> 
+                <li> <a href="../index.html">Home </a>  </li>
+                <li> <a href="../index.html#about-us">About Us </a> </li>
+                <li class="has-submenu"> <a href="../htmlp/destination.html" onlick="toggleSubMenu(event)"> Destinations </a>  
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/mount.html">Mount Lebanon </a> </li>
+                        <li> <a href="../htmlp/beirut.html">Beirut </a> </li>
+                        <li> <a href="../htmlp/south.html">South </a> </li>
+                        <li> <a href="../htmlp/north.html">North </a> </li>
+                        <li> <a href="../htmlp/beqaa.html">Bekaa </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu"> <a href="../htmlp/experience.html" onclick="toggleSubMenu(event)">Experiences</a> 
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/food&cuisine.html">Food & Cuisine </a> </li>
+                        <li> <a href="../htmlp/culture&traditions.html">Culture & Traditions </a></li>
+                        <li> <a href="../htmlp/outdooradventure.html">Outdoor Adventures </a> </li>
+                        <li> <a href="../htmlp/souvenir.html">Shopping & Souvenirs </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu">
+                    <a href="../htmlp/plan.html" onclick="toggleSubMenu(event)">Plan Your Trip</a>
+                    <ul class="sub">
+                      <li><a href="../htmlp/travel.html">Travel Tips & Safety</a></li>
+                      <li><a href="../htmlp/transportation.html">Transportation & Accommodation Guide</a></li>
+                      <li><a href="../htmlp/itinery.html">Itinerary Ideas</a></li>
+                    </ul>
+                </li>
+                <li> <a href="../htmlp/contact.html"> Contact Us </a> </li>
+            </ul>
+        </nav>
+      </header>
+    
+
+
+<div class="intro">
+    <h1>Transportation & Accommodation Guides</h1>
+</div>
+
+<section class="section">
+    <h2>Transportation Guides</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="../images/plan your trip/lebanon’s-buses-finally-go-digital-1521x649.webp" alt="Public Bus">
+            <h3>Public Buses & Minibuses</h3>
+            <p>Affordable and widely available, great for exploring cities like Beirut and Tripoli.</p>
+
+            <p class="title">Download the ACTC App:</p>
+            <div class="btn">
+                <a href="https://play.google.com/store/apps/details?id=org.android.actc&hl=en" target="_blank" class="btn">Google Play</a>
+                <a href="https://apps.apple.com/vg/app/actc-pt/id6747378046" target="_blank" class="btn">App Store</a>
+            </div>
+        </div>
+
+      
+        <div class="card">
+            <img src="../images/plan your trip/taxi.jpg" alt="Taxi">
+            <h3>Taxis & Ride-Hailing Apps</h3>
+            <p>Convenient for short trips. Apps like Uber or Bolt make fares predictable.</p>
+        </div>
+
+        
+        <div class="card">
+            <img src="../images/plan your trip/car rentals.jpg" alt="Car Rental">
+            <h3>Car Rentals</h3>
+            <p>Flexible for remote areas. Check insurance coverage and valid license.</p>
+            <p> Visit <a id="link" href="https://www.bing.com/ck/a?!&&p=1164f92828015820e9323d93a3f8819b94d2e669e043c1ce18420a7ef211f561JmltdHM9MTc2NDExNTIwMA&ptn=3&ver=2&hsh=4&fclid=12751573-84a2-6a09-134c-003785eb6b8f&psq=car+rentals+in+lebanon&u=a1aHR0cHM6Ly93d3cua2F5YWsuY29tL0xlYmFub24tQ2FyLVJlbnRhbHMuMTM3LmNyYy5odG1sP21zb2NraWQ9MTI3NTE1NzM4NGEyNmEwOTEzNGMwMDM3ODVlYjZiOGY">this link</a> to learn more about how you can rent a car, it can range from a few hours to months.</p>
+        </div>
+    </div>
+</section>
+
+
+       <section class="section">
+           <h2>Accommodation Guides</h2>
+
+         <div class="cards">
+
+           <div class="card">
+               <img src="../images/plan your trip/hotels.jpg" alt="Hotel">
+               <h3>Hotels</h3>
+               <p>Options for all travelers. Check reviews, amenities, and location before booking.</p>
+
+               <p class="title">Popular Hotels</p>
+               <ul class="list">
+                 <li><strong>Hilton Beirut Downtown</strong> 
+                   <a href="https://maps.app.goo.gl/s9EiknbwnvgAu7F58" class="location">Beirut</a>
+                 </li>
+                 <li><strong>Radisson Blu Martinez</strong>
+                   <a href="https://maps.app.goo.gl/tibzqYnLmMe1UYUT9" class="location">Ain El Mreisseh</a>
+                 </li>
+                 <li><strong>Le Royal Hotel</strong>
+                   <a href="https://maps.app.goo.gl/cjkJDehY14jVX7iP9" class="location">Dbayeh</a>
+                 </li>
+               </ul>
+            </div>
+
+           <div class="card">
+             <img src="../images/plan your trip/guesthouse.jpg" alt="Guesthouse">
+             <h3>Guesthouses & Inns</h3>
+             <p>Cozy, personal, and authentic local experience.</p>
+
+             <p class="title">Popular Guesthouses</p>
+             <ul class="list">
+                <li><strong>Beit Douma</strong> 
+                 <a href="https://maps.app.goo.gl/At1fcWrvzkpgvVQL9" class="location">Douma,beirut</a>
+                </li>
+                <li><strong>Beit Trad</strong>
+                 <a href="https://maps.app.goo.gl/WfDiJimswdEWj4g68" class="location">Kfour,keserwan</a>
+                </li>
+                <li><strong>Al Fundok</strong> 
+                 <a href="https://maps.app.goo.gl/XTGvNcDcpaDG99tw9" class="location">EL Chouf</a>
+                </li>
+              </ul>
+            </div>
+
+      
+            <div class="card">
+              <img src="../images/plan your trip/vacation rentals.jpg" alt="Airbnb">
+              <h3>Airbnb & Vacation Rentals</h3>
+              <p>Full apartments or homes, great for groups or longer stays.</p>
+
+              <a href="https://www.airbnb.com" class="link">Visit Airbnb Website</a>
+            </div>
+
+          </div>
+        </section>
+
+        <footer id="contact-us">
+         <p>Email: info@explorelebanon.com</p>
+         <p>Phone:+961 70 000 000</p>
+         <p>© 2025 Lebanon Tourism. All rights reserved.</p>
+        </footer>
+    
+        <script>
+         function toggleMenu() {
+         document.getElementById('main-menu').classList.toggle('show');
+         }
+        </script>
+    </body>
+</html>

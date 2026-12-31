@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/experience.css">
+    <title>experience</title>
+</head>
+<body>                
+     <header>        
+        <nav class="navbar"> 
+          <div id="logo">
+             <a href="../index.html"> <img src="../images/logo.png" alt="logo" height="80px"> </a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()"> ☰ </div>
+            <ul class="menu" id="main-menu"> 
+                <li> <a href="../index.html">Home </a>  </li>
+                <li> <a href="../index.html#about-us">About Us </a> </li>
+                <li class="has-submenu"> <a href="../htmlp/destination.html" onlick="toggleSubMenu(event)"> Destinations </a>  
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/mount.html">Mount Lebanon </a> </li>
+                        <li> <a href="../htmlp/beirut.html">Beirut </a> </li>
+                        <li> <a href="../htmlp/south.html">South </a> </li>
+                        <li> <a href="../htmlp/north.html">North </a> </li>
+                        <li> <a href="../htmlp/beqaa.html">Bekaa </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu"> <a href="../htmlp/experience.html" onclick="toggleSubMenu(event)">Experiences</a> 
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/food&cuisine.html">Food & Cuisine </a> </li>
+                        <li> <a href="../htmlp/culture&traditions.html">Culture & Traditions </a></li>
+                        <li> <a href="../htmlp/outdooradventure.html">Outdoor Adventures </a> </li>
+                        <li> <a href="../htmlp/souvenir.html">Shopping & Souvenirs </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu">
+                    <a href="../htmlp/plan.html" onclick="toggleSubMenu(event)">Plan Your Trip</a>
+                    <ul class="sub">
+                      <li><a href="../htmlp/travel.html">Travel Tips & Safety</a></li>
+                      <li><a href="../htmlp/transportation.html">Transportation & Accommodation Guide</a></li>
+                      <li><a href="../htmlp/itinery.html">Itinerary Ideas</a></li>
+                    </ul>
+                </li>
+                <li> <a href="../htmlp/contact.html"> Contact Us </a> </li>
+            </ul>
+        </nav>
+      </header>
+    
+
+
+
+    <section class="intro">
+     <h1>Savor this experience</h1>
+     <p>Breathe in the beauty, taste the passion, and feel the rhythm of our land.</p>
+    </section>
+
+    <section class="items">
+      <div class="item">
+       <img src="../images/food/food.jpg" alt="Food and Cuisine">
+        <div class="overlay">
+         <h2>Food & Cuisine</h2>
+         <a href="food&cuisine.html">Discover More</a>
+        </div>
+      </div>
+
+      <div class="item">
+       <img src="../images/culture.jpg" alt="Culture and Traditions">
+       <div class="overlay">
+         <h2>Culture & Traditions</h2>
+         <a href="culture&traditions.html">Discover More</a>
+       </div>
+     </div>
+
+     <div class="item">
+       <img src="../images/adventures.jpg" alt="Outdoor Adventures">
+       <div class="overlay">
+         <h2>Outdoor Adventures</h2>
+         <a href="outdooradventure.html">Discover More</a>
+       </div>
+     </div>
+
+     <div class="item">
+       <img src="../images/souvenir/souvenirs.jpg" alt="Shopping and Souvenirs">
+       <div class="overlay">
+         <h2>Shopping & Souvenirs</h2>
+         <a href="souvenir.html">Discover More</a>
+       </div>
+     </div>
+   </section>
+
+   <footer id="contact-us">
+     <p>Email: info@explorelebanon.com</p>
+     <p>Phone:+961 70 000 000</p>
+     <p>© 2025 Lebanon Tourism. All rights reserved.</p>
+   </footer>
+    
+   <script>
+     function toggleMenu() {
+     document.getElementById('main-menu').classList.toggle('show');
+     }
+   </script>
+ </body>
+</html>

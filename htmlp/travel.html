@@ -1,0 +1,119 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/travel.css">
+    <title>travel</title>
+</head>   
+<body>        
+     <header>     
+        <nav class="navbar"> 
+          <div id="logo">
+             <a href="../index.html"> <img src="../images/logo.png" alt="logo" height="80px"> </a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()"> ☰ </div>
+            <ul class="menu" id="main-menu"> 
+                <li> <a href="../index.html">Home </a>  </li>
+                <li> <a href="../index.html#about-us">About Us </a> </li>
+                <li class="has-submenu"> <a href="../htmlp/destination.html" onlick="toggleSubMenu(event)"> Destinations </a>  
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/mount.html">Mount Lebanon </a> </li>
+                        <li> <a href="../htmlp/beirut.html">Beirut </a> </li>
+                        <li> <a href="../htmlp/south.html">South </a> </li>
+                        <li> <a href="../htmlp/north.html">North </a> </li>
+                        <li> <a href="../htmlp/beqaa.html">Bekaa </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu"> <a href="../htmlp/experience.html" onclick="toggleSubMenu(event)">Experiences</a> 
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/food&cuisine.html">Food & Cuisine </a> </li>
+                        <li> <a href="../htmlp/culture&traditions.html">Culture & Traditions </a></li>
+                        <li> <a href="../htmlp/outdooradventure.html">Outdoor Adventures </a> </li>
+                        <li> <a href="../htmlp/souvenir.html">Shopping & Souvenirs </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu">
+                    <a href="../htmlp/plan.html" onclick="toggleSubMenu(event)">Plan Your Trip</a>
+                    <ul class="sub">
+                      <li><a href="../htmlp/travel.html">Travel Tips & Safety</a></li>
+                      <li><a href="../htmlp/transportation.html">Transportation & Accomodation Guide</a></li>
+                      <li><a href="../htmlp/itinery.html">Itinerary Ideas</a></li>
+                    </ul>
+                </li>
+                <li> <a href="../htmlp/contact.html"> Contact Us </a> </li>
+            </ul>
+        </nav>
+      </header>
+    
+
+
+
+   <div class="intro">
+      <h1>Travel Tips & Safety</h1>
+   </div>
+
+   <div class="section">
+      <div class="tip">
+          <img src="../images/plan your trip/health.jpg" alt="Health">
+          <div>
+             <h3>Health & Safety</h3>
+             <p>Carry a small medical kit, stay hydrated, and know emergency numbers.</p>
+           </div>
+      </div>
+
+       <div class="tip">
+          <img src="https://img.icons8.com/fluency/48/000000/passport.png" alt="Documents">
+          <div>
+              <h3>Travel Documents</h3>
+              <p>Check your passport validity, keep copies, and check visa requirements.</p>
+           </div>
+       </div>
+
+       <div class="tip">
+           <img src="https://img.icons8.com/fluency/48/000000/handshake.png" alt="Etiquette">
+           <div>
+              <h3>Cultural Etiquette</h3>
+              <p>Respect local customs, dress modestly, and be polite in public places.</p>
+           </div>
+       </div>
+
+       <div class="tip">
+          <img src="https://img.icons8.com/fluency/48/000000/money-bag.png" alt="Money">
+          <div>
+              <h3>Money & Payments</h3>
+              <p>Carry some cash, know ATM locations, and notify your bank about travel.</p>
+          </div>
+      </div>
+
+      <div class="tip">
+          <img src="https://img.icons8.com/fluency/48/000000/weather.png" alt="Weather">
+          <div>
+             <h3>Weather & Packing</h3>
+             <p>Check seasonal weather and pack accordingly for mountains or beaches.</p>
+          </div>
+      </div>
+
+      <div class="tip">
+          <img src="https://img.icons8.com/fluency/48/000000/wifi.png" alt="Connectivity">
+          <div>
+              <h3>Connectivity & Apps</h3>
+              <p>Get a local SIM, download maps and travel apps to navigate easily.</p>
+          </div>
+      </div>
+   </div>
+
+
+   <footer id="contact-us">
+     <p>Email: info@explorelebanon.com</p>
+     <p>Phone:+961 70 000 000</p>
+     <p>© 2025 Lebanon Tourism. All rights reserved.</p>
+   </footer>
+    
+   <script>
+     function toggleMenu() {
+     document.getElementById('main-menu').classList.toggle('show');
+     }
+   </script>
+ </body>
+</html>

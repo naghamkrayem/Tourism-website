@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/itinerary.css">
+    <title>itinerary ideas</title>
+</head>       
+<body>     
+     <header>     
+        <nav class="navbar"> 
+          <div id="logo">
+             <a href="../index.html"> <img src="../images/logo.png" alt="logo" height="80px"> </a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()"> ☰ </div>
+            <ul class="menu" id="main-menu"> 
+                <li> <a href="../index.html">Home </a>  </li>
+                <li> <a href="../index.html#about-us">About Us </a> </li>
+                <li class="has-submenu"> <a href="../htmlp/destination.html" onlick="toggleSubMenu(event)"> Destinations </a>  
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/mount.html">Mount Lebanon </a> </li>
+                        <li> <a href="../htmlp/beirut.html">Beirut </a> </li>
+                        <li> <a href="../htmlp/south.html">South </a> </li>
+                        <li> <a href="../htmlp/north.html">North </a> </li>
+                        <li> <a href="../htmlp/beqaa.html">Bekaa </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu"> <a href="../htmlp/experience.html" onclick="toggleSubMenu(event)">Experiences</a> 
+                    <ul class="sub"> 
+                        <li> <a href="../htmlp/food&cuisine.html">Food & Cuisine </a> </li>
+                        <li> <a href="../htmlp/culture&traditions.html">Culture & Traditions </a></li>
+                        <li> <a href="../htmlp/outdooradventure.html">Outdoor Adventures </a> </li>
+                        <li> <a href="../htmlp/souvenir.html">Shopping & Souvenirs </a> </li>
+                    </ul>
+                </li>
+                <li class="has-submenu">
+                    <a href="../htmlp/plan.html" onclick="toggleSubMenu(event)">Plan Your Trip</a>
+                    <ul class="sub">
+                      <li><a href="../htmlp/travel.html">Travel Tips & Safety</a></li>
+                      <li><a href="../htmlp/transportation.html">Transportation & Accommodation Guide</a></li>
+                      <li><a href="../htmlp/itinery.html">Itinerary Ideas</a></li>
+                    </ul>
+                </li>
+                <li> <a href="../htmlp/contact.html"> Contact Us </a> </li>
+            </ul>
+        </nav>
+      </header>
+    
+
+
+   <div class="intro">
+     <h2>Lebanon Itinerary Ideas</h2>
+     <p>Your 5-day adventure, beautifully planned.</p>
+   </div>
+
+   <section class="itinerary">
+
+     <div class="box">
+         <div class="label">1</div>
+         <h2>Day 1 — Beirut City Exploration</h2>
+         <ol>
+             <li><strong>Morning:</strong> Walk in Zaitunay Bay and enjoy a snack or brunch.</li>
+             <li><strong>Afternoon:</strong> Explore Beirut Souks, go shopping, enjoy a matcha or coffee.</li>
+             <li><strong>Evening:</strong> Nightlife in Gemmayze or Hamra.</li>
+             <li class="extra"><strong>Extra:</strong> Visit the National Museum of Beirut.</li>
+            </ol>
+        </div>
+
+     <div class="box">
+         <div class="label">2</div>
+         <h2>Day 2 — Jbeil & Keserwan</h2>
+         <ol>
+              <li><strong>Morning:</strong> Relax at Jbeil beach.</li>
+              <li><strong>Afternoon:</strong> Seafood lunch + walk in Byblos Old Souk.</li>
+              <li><strong>Sunset:</strong> Visit Harissa for a stunning view.</li>
+              <li class="extra"><strong>Extra:</strong> Explore Jeita Grotto.</li>
+          </ol>
+       </div>
+
+     <div class="box">
+            <div class="label">3</div>
+            <h2>Day 3 — South Lebanon</h2>
+            <ol>
+                <li><strong>Morning:</strong> Visit Saida Sea Castle.</li>
+                <li><strong>Afternoon:</strong> Lunch in Jezzine with the waterfall view.</li>
+                <li class="extra"><strong>Extra:</strong> Trip to Tyre.</li>
+            </ol>
+        </div>
+
+  
+     <div class="box">
+            <div class="label">4</div>
+            <h2>Day 4 — Adventure Day</h2>
+            <ol>
+                <li><strong>Main Option:</strong> Visit Baatara Waterfall and enjoy a nature hike.</li>
+                <li><strong>OR:</strong> Explore Tripoli’s old souks & Mina port.</li>
+                <li class="extra"><strong>Extra:</strong> Visit Bcharre or the Cedars.</li>
+            </ol>
+        </div>
+
+
+     <div class="box">
+         <div class="label">5</div>
+         <h2>Day 5 — Bekaa Valley</h2>
+         <ol>
+             <li><strong>Morning:</strong> Visit Baalbek Temples.</li>
+             <li><strong>Afternoon:</strong> Dinner in Zahle by the river.</li>
+             <li class="extra"><strong>Extra:</strong> Visit Anjar.</li>
+            </ol>
+        </div>
+
+    </section>
+
+
+
+
+    <footer id="contact-us">
+        <p>Email: info@explorelebanon.com</p>
+        <p>Phone:+961 70 000 000</p>
+        <p>© 2025 Lebanon Tourism. All rights reserved.</p>
+    </footer>
+    
+    
+    <script>
+        function toggleMenu() {
+         document.getElementById('main-menu').classList.toggle('show');
+        }
+    </script>
+</body>
+</html>
